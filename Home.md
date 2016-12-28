@@ -1,6 +1,10 @@
 # ArduinoBoard
 The ArduinoBoard on the ICARUS Rover is used to direct the I/O operations via Arduino Shields.  The ArduinoBoards are primarily connected to [ControlModules](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONTROLMODULE), but may also be connected to [ComputeModules](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMPUTEMODULE) as needed.  The ICARUS Rover is designed to be as scalable as possible, as such every ArduinoBoard installed on the Rover has the same software.  The ArduinoBoard is configured at run-time, including initializing any/all shields, assigning pins, getting default values for each pin, etc.  
 
+Although in theory any type of Arduino Board can be used, the following are a list of currently supported Boards:
+* Arduino Mega 2560
+* Arduino Uno (soon)
+
 The following Shields are currently supported:
 ## ServoShield
 The ServoShield ([reference](https://www.adafruit.com/product/1411)) is used to generate PWM Signals for the Servos and Speed Controllers on the Robot.  

@@ -20,6 +20,7 @@ There is currently a maximum limit on the number of Shields that can be installe
 
 # Operation
 The following is a list of operations the ArduinoBoard performs, starting when it first powers on.
+
 1. Initialize all Variables, Structures and Serial Ports.
 1. Change Current State to: BOOT
 1. Scan the I2C Bus for all available Devices.
@@ -29,6 +30,7 @@ The following is a list of operations the ArduinoBoard performs, starting when i
 1. Wait for communication with a ControlModule
 
 When a ControlModule starts, it will automatically configure each ArduinoBoard.  The following are a list of operations the ControlModule and ArduinoBoard will perform to finish the initializing operation.
+
 1. Receive the Shield Configuration information and initialize all shields.
 1. Change Current State to: SHIELDS_CONFIGURED
 1. Receive the Digital I/O Configuration information for each appropriate Shield and initialize all ports as appropriate.
